@@ -1,0 +1,3 @@
+Algorithm,Execution Time (Seconds),Frequent Itemsets,Association Rules
+Apriori,0.24830341339111328,333,125
+FP-Growth,0.2937591075897217,333,125
